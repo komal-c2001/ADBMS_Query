@@ -8,7 +8,6 @@ create table Department(dept_id int,dept_name varchar(20),dept_location varchar(
 
 desc staff;
 desc Department;
-
 -- add new a column in the table
 alter table staff add location varchar(20);
 alter table staff add joining_year int;

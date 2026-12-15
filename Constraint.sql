@@ -6,7 +6,6 @@ use company_db;
 -- NOT NULL constraint
 create table Employee(EmpID int NOT NULL, FirstName varchar(10),LastName varchar(10),EmpAge int);
 desc Employee;
-
 insert into Employee values(NULL, "Priya","Desai",25);
 insert into Employee values(1, NULL,"Desai",25);
 insert into Employee values(1, "Ravi","Kumar",20);

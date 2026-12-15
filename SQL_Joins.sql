@@ -12,7 +12,6 @@ values
 (104,'Rashi');
 
 select * from employee;
-
 create table projects(project_id int primary key,pname varchar(50), employee_id int ,foreign key(employee_id) references employee(employee_id));
 desc projects;
 insert into projects(project_id,pname,employee_id)

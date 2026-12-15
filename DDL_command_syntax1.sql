@@ -11,7 +11,6 @@ alter table Employees add phone int not null;
 alter table Employees modify EmpName varchar(100);
 
 alter table Employees add DeptID int;
-
 alter table Employees add foreign key(DeptID) references Departments(DeptID) on delete cascade;
 ALTER TABLE Employees RENAME COLUMN EmpName TO EmployeeName;
 

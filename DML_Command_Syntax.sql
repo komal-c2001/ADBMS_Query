@@ -11,9 +11,7 @@ values
 (103,"Bhavya","Bhat",20,"North");
 
 insert into Employee values(104, "Priya","Desai",25,NULL);
-
 select * from Employee;
-
 update Employee set EmpZone = "South" where EmpID = 104;
 
 set sql_safe_updates = 0;

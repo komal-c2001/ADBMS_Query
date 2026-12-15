@@ -13,7 +13,6 @@ select max(Experience) from employee; -- Max
 select avg(Experience) as exp_exr from employee; -- Avg
 
 select * from employee;
-
 -- group by clause
 -- find the dept wise employee count
 select dept ,count(*) as employee_count from employee group by dept;

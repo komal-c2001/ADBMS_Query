@@ -13,7 +13,6 @@ values
 
 select * from customer;
 alter table customer add primary key (Custid);
-
 select Custid,custname,City from customer;
 
 select * from customer where Custid = 3;

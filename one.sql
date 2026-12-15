@@ -17,7 +17,6 @@ alter table staff add joining_year int;
 alter table staff add (age int , contact_no int(10));
 
 desc staff;
-
 -- change the data type of a column in an existing table.
 alter table staff modify first_name text;
 

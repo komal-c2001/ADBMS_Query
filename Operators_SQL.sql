@@ -13,7 +13,6 @@ values
 (5,'kirti','Joshi','F','President','HR','M15');
 
 select * from employee;
-
 -- select Distinct keyword
 
 select distinct Dept from employee order by Dept;
